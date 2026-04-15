@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chokchai | Trading & Automation</title>
+  <meta name="description" content="Dark-style landing page for GitHub Pages" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121a27;
+      --text: #e8eefc;
+      --muted: #9fb0d1;
+      --primary: #5ea2ff;
+      --accent: #7ef0c2;
+      --border: #22314a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, #1a2a46 0%, var(--bg) 60%);
+      color: var(--text);
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 64px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 42px; }
+    .logo { font-weight: 800; letter-spacing: .4px; }
+    .badge {
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: rgba(255,255,255,.02);
+    }
+    .hero { padding: 24px 0 10px; }
+    h1 { font-size: clamp(30px, 6vw, 56px); line-height: 1.06; margin: 0 0 16px; }
+    p.sub { color: var(--muted); max-width: 720px; font-size: 18px; margin: 0 0 26px; }
+    .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+    .btn {
+      border: 1px solid transparent; border-radius: 12px; padding: 12px 16px;
+      text-decoration: none; color: #08111f; background: linear-gradient(120deg, var(--primary), var(--accent));
+      font-weight: 700;
+    }
+    .btn.alt { background: transparent; color: var(--text); border-color: var(--border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .footer { margin-top: 42px; color: var(--muted); font-size: 13px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo">CHOKCHAI<span style="color:var(--primary)">.</span></div>
+      <div class="badge">GitHub Pages • Dark Theme</div>
+    </div>
+
+    <section class="hero">
+      <h1>สร้างระบบอย่างมีวินัย<br/>เก็บสถิติ แล้วค่อยโต</h1>
+      <p class="sub">นี่คือหน้าเว็บเริ่มต้นของคุณบน GitHub Pages โทนเข้ม เรียบ เท่ และพร้อมต่อยอดเป็น dashboard, portfolio หรือหน้าแสดงผล bot ในอนาคต</p>
+
+      <div class="cta">
+        <a class="btn" href="#">เริ่มโปรเจกต์ต่อ</a>
+        <a class="btn alt" href="https://github.com" target="_blank" rel="noreferrer">ดู GitHub</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>📊 Data First</h3>
+          <p>ตัดสินใจจากตัวเลขจริง ไม่ใช่อารมณ์</p>
+        </div>
+        <div class="card">
+          <h3>🛡️ Risk Control</h3>
+          <p>ชนะไม่ต้อง 100% ขอแค่เล่นเกมได้นานพอ</p>
+        </div>
+        <div class="card">
+          <h3>⚙️ Automation</h3>
+          <p>ค่อย ๆ พัฒนาแบบ step-by-step อย่างมืออาชีพ</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      Deploy path: <span class="mono">index.html</span> • อัปเดตข้อความได้ทันทีในไฟล์นี้
+    </div>
+  </div>
+</body>
+</html>
